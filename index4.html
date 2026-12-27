@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopNest | Online Shopping | Website</title>
+    <link rel="stylesheet" href="EndModule2.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">ShopNest<span>.</span></div>
+
+        <div class="search-box">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search products..."
+            >
+        </div>
+        <button class="cart-toggle" id="cartToggle">
+            Cart <span id="cartCount">0</span>
+        </button>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div>
+            <p class="hero-tag">WELCOME TO SHOPNEST</p>
+            <h1>Find Your Everyday<br>Essentials.</h1>
+            <p>Discover quality products at great prices.</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main-container">
+
+        <!-- Category Filters -->
+        <section class="filter-section">
+            <h2>Explore Products</h2>
+
+            <div class="category-buttons" id="categoryButtons">
+                <button class="filter-btn active" data-category="All">All</button>
+                <button class="filter-btn" data-category="Electronics">Electronics</button>
+                <button class="filter-btn" data-category="Clothing">Clothing</button>
+                <button class="filter-btn" data-category="Footwear">Footwear</button>
+                <button class="filter-btn" data-category="Books">Books</button>
+            </div>
+        </section>
+
+        <!-- Products -->
+        <section class="products-section">
+            <div class="products-grid" id="productsContainer"></div>
+
+            <p id="noProductsMessage" class="no-products hide">
+                No products found.
+            </p>
+        </section>
+
+    </main>
+
+    <!-- Cart Sidebar -->
+    <aside class="cart-sidebar" id="cartSidebar">
+
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button id="closeCart" class="close-btn">&times;</button>
+        </div>
+
+        <div id="cartItems" class="cart-items"></div>
+
+        <div class="cart-footer">
+            <h3>Total: ₹<span id="cartTotal">0.00</span></h3>
+            <button class="checkout-btn" id="checkoutBtn">
+                Checkout
+            </button>
+        </div>
+
+    </aside>
+
+    <!-- Overlay -->
+    <div class="overlay" id="overlay"></div>
+
+    <script src="EndModule2.js"></script>
+
+</body>
+</html>
